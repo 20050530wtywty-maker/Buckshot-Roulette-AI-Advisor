@@ -13,6 +13,10 @@
 3. 点击 **Install**。安装完成后关闭安装器，从 Steam 启动游戏。
 4. 进入**单人无尽模式**，轮到你时左上角应显示 **64 nodes** 和行动建议。
 
+![英文安装器窗口，游戏目录右侧为 Browse，右下角为 Install](installer-en.png)
+
+*你的游戏路径可能与图中不同。核对目录后，点击右下角的 Install。*
+
 请保留 `Setup.exe` 用于修复和卸载。在 Steam 库中右键游戏，选择「管理 → 浏览本地文件」。如果看到 `Buckshot Roulette_windows`，打开它就能找到游戏主程序。
 
 ## 怎么用

@@ -13,6 +13,10 @@ You'll need the Steam edition of *Buckshot Roulette* on 64-bit Windows 10 or 11.
 3. Click **Install**. Once it's done, close the installer and launch the game through Steam.
 4. Start **Double or Nothing**. On your first turn, look for **64 nodes** and a suggested move in the top left.
 
+![English installer showing Browse beside the game folder and Install at the bottom right](installer-en.png)
+
+*Your game folder may differ. Check the path, then click Install at the bottom right.*
+
 Keep `Setup.exe` for repairs and removal. To find the game in Steam, right-click its title and choose **Manage → Browse local files**. Open `Buckshot Roulette_windows` if present.
 
 ## Playing
