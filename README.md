@@ -1,35 +1,46 @@
-# Buckshot-Roulette-AI-Advisor
-给《恶魔轮盘》单人无尽模式做的本地 AI 决策助手。它只根据玩家能知道的信息给出下一步建议，不偷看弹序，下一轮道具数量，种类，对手信息。
-本来只是个半成品，想着拿去打一局试试水，结果第一把就打到了800 多亿。在冲击 1600 亿的路上暴毙了。😋
-寻思着都能打到这儿了，我也懒得再调了，干脆当成品发出来吧。于是就有了 v1.0.0。
+# Buckshot Roulette AI Advisor
 
-## 怎么用
+[Download for Windows](https://github.com/20050530wtywty-maker/Buckshot-Roulette-AI-Advisor/releases/latest/download/Buckshot-Roulette-AI-Advisor-Windows-x64.zip) · [Setup guide](docs/guide.md) · [简体中文](README.zh-CN.md)
 
-1.支持 **Windows 10 / 11（64 位）**，不用自己配 Python 环境。，进入RELEASE下载
- **完整解压**，打开里面的 `先看这里-安装教程.html`，跟着教程安装。
-2. 进入单人无尽模式，游戏中随时按 **F5、F6、F7** 切换模式。
+Get a suggested move each turn in **Double or Nothing**, the single-player endless mode in *Buckshot Roulette*. The advisor runs offline and uses the same clues you get. No peeking at the shell order, the next deal, or the Dealer’s private information.
 
-## 选哪个模式？
+I took a half-finished build for a spin and made it past **$80 billion** on my first run. Then I went for $160 billion and got smoked. 😋
 
-**无脑先按 F7 就行。** 我实战打了几个小时，绝大多数时候几乎都是秒出建议。等得最久的那次大概 **20 秒**，也就碰到过这么一次。
+Good enough for v1.0.0, I figured.
 
-| 按键 | 模式 | 它怎么做决定 |
+**v1.1.0** adds an English installer and in-game tips. The [Chinese build](https://github.com/20050530wtywty-maker/Buckshot-Roulette-AI-Advisor/releases/tag/v1.0.0) is still available.
+
+![The English 64-node overlay recommends “Shoot the Dealer” with a 50% chance of a live shell](docs/advisor-en.png)
+
+<details>
+<summary>The moment I should’ve cashed out</summary>
+
+![The game shows $163,347,169,280 at stake after choosing to double](https://github.com/user-attachments/assets/5cc5d5b2-2200-4661-9dea-85cee84618e5)
+
+</details>
+
+## Getting started
+
+You’ll need the Steam version of the game and 64-bit Windows 10 or 11. No Python setup required. If you have v1.0.0 installed, remove it with its original installer first.
+
+1. Close the game and extract the [Windows ZIP](https://github.com/20050530wtywty-maker/Buckshot-Roulette-AI-Advisor/releases/latest/download/Buckshot-Roulette-AI-Advisor-Windows-x64.zip).
+2. Run **Setup.exe**, check the game folder and click **Install**.
+3. Launch the game through Steam and start **Double or Nothing**. On your turn, look in the upper left for a suggested move.
+
+## Which mode should I use?
+
+**I’d go straight to F7.** It starts in F6 by default, so hit F7 once per session. I played for a few hours and got most suggestions almost instantly. The longest wait was about 20 seconds.
+
+| Key | Mode | How it picks a move |
 | --- | --- | --- |
-| **F5** | 纯 A | 纯强化学习模型，不开搜索，直接给建议。 |
-| **F6** | 64 节点搜索 | 给模型配个小功率版求解器，限定在 64 个节点内搜索。 |
-| **F7** | 全仓遍历 | 求解器火力全开，把当前这一仓可能发生的情况都算一遍。 |
+| F5 | Model only | The reinforcement learning model picks a move without searching ahead. |
+| F6 | 64-node search (default) | The solver explores up to 64 decision nodes in a regular search. |
+| F7 | Full search | The solver works through the current load of shells. If the game reaches a reload, the model estimates your chances from there. |
 
+Press **F8** to toggle the overlay or **F9** to switch between compact and detailed views.
 
-## 谁做的
+## Credits
 
-我负责设计实验、训练和评估模型、进游戏实测。代码全是 OpenAI Codex 写的。
+I designed the experiments, trained and evaluated the model, and tested it in-game. OpenAI Codex wrote all the code.
 
-要是它帮你赢了庄家，顺手给颗小星星呗。⭐
-
-## 游戏内提示
-
-![全仓遍历模式下，AI 建议使用香烟](https://github.com/user-attachments/assets/70f3956d-5e19-49f3-9cb5-26afcd3eec78)
-
-## 实战记录
-
-![加倍时的账面金额 163,347,169,280](https://github.com/user-attachments/assets/5cc5d5b2-2200-4661-9dea-85cee84618e5)
+If it helped you beat the Dealer, toss me a star. ⭐
