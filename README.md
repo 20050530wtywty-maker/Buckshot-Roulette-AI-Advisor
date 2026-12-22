@@ -12,8 +12,6 @@ Good enough for v1.0.0, I figured.
 
 ![The English 64-node overlay recommends “Shoot the Dealer” with a 50% chance of a live shell](docs/advisor-en.png)
 
-<details>
-<summary>The moment I should’ve cashed out</summary>
 
 ![The game shows $163,347,169,280 at stake after choosing to double](https://github.com/user-attachments/assets/5cc5d5b2-2200-4661-9dea-85cee84618e5)
 
